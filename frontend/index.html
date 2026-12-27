@@ -3,22 +3,73 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NailScope AI — Human Nail Health Screening & Biomarker Checker</title>
+    <title>NailScope AI — Online Fingernail Health Checker &amp; Visual Biomarker Scanner</title>
     <meta
       name="description"
-      content="NailScope AI analyzes human fingernail photos with computer vision and symptom context to screen for pallor, yellowing, cyanosis, ridges, and nail health indicators."
+      content="NailScope AI analyzes human fingernail photos with computer vision and symptom context to screen for pallor, yellowing, cyanosis, Beau's lines, dark streaks, and nail health indicators."
     />
     <meta
       name="keywords"
-      content="nail health checker, fingernail health analyzer, AI nail screening, Beau's lines, koilonychia, onychomycosis, nail biomarkers"
+      content="NailScope AI, nail health checker, fingernail health analyzer, AI nail screening, Beau's lines, koilonychia, onychomycosis, Terry's nails, cyanosis nail bed, nail biomarkers"
     />
     <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://nailscope-ai.onrender.com/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="NailScope AI — Clinical Nail Health Screening" />
+    <meta property="og:url" content="https://nailscope-ai.onrender.com/" />
+    <meta property="og:title" content="NailScope AI — Fingernail Health Checker &amp; Visual Screening" />
     <meta
       property="og:description"
-      content="Upload or capture a nail photo to inspect color, texture, and health screening insights with an educational clinical atlas."
+      content="Upload or capture a nail photo to inspect color, ridges, texture, and evidence-based health screening insights with an educational clinical atlas."
     />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "NailScope AI",
+            "url": "https://nailscope-ai.onrender.com/",
+            "applicationCategory": "HealthApplication",
+            "operatingSystem": "Web",
+            "description": "Hybrid computer vision and symptom-based screening tool that inspects human fingernail photos for color, ridge, and texture biomarkers.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What can fingernail color and texture reveal about health?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Changes in fingernail color or surface texture—such as pale nail beds, yellowing and thickening, bluish cyanotic tones, horizontal Beau's lines, or unexplained dark vertical bands—can reflect local nail conditions, nutritional gaps, or systemic factors worth discussing with a clinician."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does NailScope AI analyze a nail photo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "NailScope AI checks photo sharpness, lighting, and framing, segments the central nail plate using OpenCV in CIELAB and HSV color spaces, extracts visual biomarkers, combines them with your symptom context, and optionally runs multimodal Gemini Vision analysis."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is NailScope AI a medical diagnosis tool?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. NailScope AI is an educational screening tool and is not a substitute for professional medical diagnosis by a doctor or dermatologist."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -28,6 +79,15 @@
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased">
     <div id="root"></div>
+    <noscript>
+      <main style="max-width:720px;margin:2rem auto;font-family:sans-serif;padding:1rem;">
+        <h1>NailScope AI — Fingernail Health Checker &amp; Visual Biomarker Scanner</h1>
+        <p>
+          Analyze human fingernail photographs for pallor, yellowing, bluish cyanosis undertones,
+          horizontal ridges (Beau's lines), surface pitting, and dark longitudinal bands alongside symptom context.
+        </p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
